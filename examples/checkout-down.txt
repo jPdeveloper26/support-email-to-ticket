@@ -1,0 +1,8 @@
+From: Dana Whitfield
+Subject: URGENT - nobody can pay
+
+Hi team,
+
+Since about 8am nobody can complete checkout on our store (greenleafgoods.example). Customers get "There was an error processing your payment" after entering their card. We haven't changed anything. This is costing us sales every hour, please help ASAP.
+
+Dana

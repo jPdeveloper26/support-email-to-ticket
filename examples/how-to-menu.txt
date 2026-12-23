@@ -1,0 +1,6 @@
+Hello,
+
+Could you tell me how to add a new page to the main menu on our website? I created a "Gallery" page but it doesn't show up at the top. No rush.
+
+Thanks,
+Marco
